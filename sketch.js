@@ -1,23 +1,13 @@
-let circleSize = 10;
-let mouseX= 200
-let mouseY= 200
-
 function setup() {
-  createCanvas(400, 400);
-  noStroke();
-}
-
-function draw() {
-  background(230, 100, 0);
-  circle(250,200,0);
+  createCanvas(700, 700);
+  background("red");
+  // move the origin to the center of the canvas
+  translate(width/2, height/2);
+  // draw a circle in the middle
+  circle(0, 50, 250); 
   
-  // Draw a circle centered at the mouse position
-  fill(mouseX, mouseY, 200);
-  circle(mouseX, mouseY, circleSize);
-  
-  // Grow the circle size over time, resetting if it gets too big
-  circleSize = circleSize + 1;
-  if (circleSize > 400) {
-    circleSize = 10;
-  }
+  fill("#000000");
+  circle(0, 95, 40); // we can draw more circles
+  circle(-70, 0, 60);
+  circle(30, 0, 60);
 }
